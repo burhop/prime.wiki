@@ -1,3 +1,16 @@
-Welcome to the prime wiki!
+# Welcome to the prime wiki!
+
+Prime numbers are something cool I started playing with in 10th grade high school. So, I'm going to start with the basics in case any bright teenagers are reading.  If you want to jump ahead, here are some links:
+
+1. Give me the program to find prime numbers.
+2. Tell me about the code. I want to use/improve/hack it.
+3. Lets do some art or other fun things with primes.
+4. What other cool work is out there (References and links).
+
+Still here? Good.  Lets start with this:
+
+
+
+This repository is for sharing out some fun code for playing with prime numbers.  
 
 ![Ulam Spiral](https://github.com/burhop/prime/blob/master/python/primeSpiral.png)
