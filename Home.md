@@ -9,6 +9,7 @@ Prime numbers are something cool I started playing with in 10th grade high schoo
 
 Still here? Good.  Lets start with this:
 
+[![Alt text](https://img.youtube.com/vi/9pgA-H77BLc/0.jpg)](https://www.youtube.com/watch?v=9pgA-H77BLc)
 
 
 This repository is for sharing out some fun code for playing with prime numbers.  
