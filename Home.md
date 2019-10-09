@@ -11,7 +11,3 @@ Still here? Good.  Lets start with the basics. This is a good video on what prim
 
 [![Alt text](https://img.youtube.com/vi/FBbHzy7v2Kg/0.jpg)](https://www.youtube.com/watch?v=FBbHzy7v2Kg)
 
-
-This repository is for sharing out some fun code for playing with prime numbers.  
-
-![Ulam Spiral](https://github.com/burhop/prime/blob/master/python/primeSpiral.png)
